@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФизКвиз — Тренажер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Главное меню -->
+        <div id="menu">
+            <h1>Физический Тренажер</h1>
+            <p>Выберите режим (10 случайных вопросов):</p>
+            <div class="menu-grid">
+                <button onclick="startApp('all')">Все разделы</button>
+                <button onclick="startApp('mechanics')">Механика</button>
+                <button onclick="startApp('thermo')">Термодинамика</button>
+                <button onclick="startApp('electrodynamics')">Электричество</button>
+                <button onclick="startApp('optics')">Оптика и Кванты</button>
+            </div>
+        </div>
+
+        <!-- Зона теста -->
+        <div id="quiz" class="hidden">
+            <div class="progress-info">
+                <span id="progress-text">Вопрос 0 из 10</span>
+            </div>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <div class="card">
+                <h2 id="question-text">Загрузка...</h2>
+                <input type="text" id="answer-input" placeholder="Введите ответ" autocomplete="off">
+                
+                <div id="keyboard" class="keyboard">
+                    <button type="button" onclick="insertSymbol('ρ')">ρ</button>
+                    <button type="button" onclick="insertSymbol('ν')">ν</button>
+                    <button type="button" onclick="insertSymbol('λ')">λ</button>
+                    <button type="button" onclick="insertSymbol('Δ')">Δ</button>
+                    <button type="button" onclick="insertSymbol('²')">²</button>
+                    <button type="button" onclick="insertSymbol('³')">³</button>
+                    <button type="button" onclick="insertSymbol('η')">η</button>
+                    <button type="button" onclick="insertSymbol('h')">h</button>
+					<button type="button" onclick="insertSymbol('μ')">μ</button>
+                </div>
+
+                <button id="submit-btn" class="main-btn">Проверить</button>
+            </div>
+            <p id="feedback"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
